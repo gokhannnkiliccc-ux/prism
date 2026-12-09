@@ -1,4 +1,6 @@
-PRISM V1.5
+PRISM V1.6
 Mevcut prism GitHub deposuna dosyaları yükleyin ve commit edin. Yayın: https://gokhannnkiliccc-ux.github.io/prism/
 Paylaşım: sağ üst simge; desteklenmeyen cihazlarda bağlantı kopyalama. Bazı uygulamalarda tam URL görünür.
 Model teoriktir; saha doğrulaması yapılmamıştır.
+
+Zaman çizelgesi: dakika seçimi, saat etiketleri, oynat/duraklat.
