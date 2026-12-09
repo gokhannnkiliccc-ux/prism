@@ -1,0 +1,4 @@
+PRISM V1.4
+Yeni, temiz bir GitHub deposu oluşturun (ör. prism-oil-spill). Tüm dosyaları ana dizine yükleyin. Settings > Pages > Deploy from a branch > main / (root). Yeni bağlantıyı Safari ile açıp Ana Ekrana Ekle seçeneğini kullanın.
+Eski yayın ve depo ayrı olarak kapatılmalıdır. Yeni adres eski yerel senaryoları otomatik taşımaz.
+Model teoriktir; saha doğrulaması yapılmamıştır.
