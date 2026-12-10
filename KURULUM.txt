@@ -1,4 +1,4 @@
-PRISM V2.0 — Kıyı etkileşimi
+PRISM V2.0.1 — Kıyı etkileşimi
 ZIP içindeki 9 dosyayı GitHub Pages deposunun köküne yükleyin.
 Kıyı maskesi: GSHHS intermediate (Basemap veri paketi), 24–30° D / 36–41° K, 0.001 derece, kara hücreleri muhafazakâr biçimde işaretlenmiştir. Kapsam dışında hesaplama yapılmaz. Küçük yapılar eksik olabilir.
-96 eşit hacimli temsili parçacık, D=1 m²/s; kıyıda eksen boyunca kayma ve ters akışta serbestleşme. Bilimsel doğrulama yapılmamıştır. Müdahale kararlarında tek başına kullanılmamalıdır.
+96 eşit hacimli temsili parçacık, D=1 m²/s; yerel kıyı normaline göre teğetsel hareket ve ters akışta serbestleşme. Kıyı yakınında rastgele yayılım kapalıdır. Maske çözünürlüğü değişmemiştir. Bilimsel doğrulama yapılmamıştır. Müdahale kararlarında tek başına kullanılmamalıdır.
