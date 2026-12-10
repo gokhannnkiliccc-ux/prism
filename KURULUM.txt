@@ -1,8 +1,4 @@
-PRISM V1.7
-Mevcut prism GitHub deposuna dosyaları yükleyin ve commit edin. Yayın: https://gokhannnkiliccc-ux.github.io/prism/
-Paylaşım: sağ üst simge; desteklenmeyen cihazlarda bağlantı kopyalama. Bazı uygulamalarda tam URL görünür.
-Model teoriktir; saha doğrulaması yapılmamıştır.
-
-Zaman çizelgesi: dakika seçimi, saat etiketleri, oynat/duraklat.
-
-Zaman çizelgesinde başlangıca uzaklık, toplam sürüklenme ve yön gösterilir.
+PRISM V2.0 — Kıyı etkileşimi
+ZIP içindeki 9 dosyayı GitHub Pages deposunun köküne yükleyin.
+Kıyı maskesi: GSHHS intermediate (Basemap veri paketi), 24–30° D / 36–41° K, 0.001 derece, kara hücreleri muhafazakâr biçimde işaretlenmiştir. Kapsam dışında hesaplama yapılmaz. Küçük yapılar eksik olabilir.
+96 eşit hacimli temsili parçacık, D=1 m²/s; kıyıda eksen boyunca kayma ve ters akışta serbestleşme. Bilimsel doğrulama yapılmamıştır. Müdahale kararlarında tek başına kullanılmamalıdır.
