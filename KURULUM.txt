@@ -1,2 +1,2 @@
-PRISM V1.14
+PRISM V1.15
 GitHub: index.html ve sw.js dosyalarını güncelleyin. Diğer dosyalar V1.12 ile aynıdır.
